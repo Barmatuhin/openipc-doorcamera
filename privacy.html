@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Insert your Google Search Console verification meta tag here if requested. -->
+<title>Privacy policy · OpenIPC Backup</title>
+<meta name="description" content="How OpenIPC Backup handles Google Drive access, camera recordings, stored metadata and deletion requests.">
+<style>*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#132e35;font:17px/1.65 system-ui,-apple-system,sans-serif}main,header,footer{max-width:880px;margin:auto;padding:0 6%}header,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:15px}header{padding-top:32px;padding-bottom:24px}a{color:#006958;text-underline-offset:4px}a:hover{color:#0a403b}a:focus-visible{outline:3px solid #efae4b;outline-offset:4px}.brand{display:flex;align-items:center;gap:11px;color:#132e35;text-decoration:none;font-weight:750}.lens{width:30px;height:30px;border-radius:10px;background:radial-gradient(circle,#fff 0 15%,#007563 17% 32%,#fff 34% 39%,#007563 41%)}h1,h2,p{margin:0}h1{font-size:clamp(36px,6vw,56px);line-height:1.07;letter-spacing:-.05em;max-width:620px}h2{font-size:21px;line-height:1.3;letter-spacing:-.02em;margin-bottom:9px}p+p{margin-top:12px}section{border-top:1px solid #cdd9d4;padding:24px 0}article{padding:42px 0 34px;border-top:1px solid #cdd9d4}article p{margin-top:20px;font-size:19px;color:#3e565c}.hero{background:#123a40;color:#fff;border:0;border-radius:22px;padding:clamp(24px,5vw,46px);margin:10px 0 30px}.hero p{color:#d9ebe7}.hero a{display:inline-block;background:#baf3d9;color:#103c37;font-size:16px;font-weight:650;text-decoration:none;border-radius:9px;padding:10px 18px;margin-top:24px}.hero a:hover{background:#e2fff0}footer{padding-top:22px;padding-bottom:36px;border-top:1px solid #cdd9d4}small{color:#4b6466;font-size:14px}code{overflow-wrap:anywhere;font-size:.94em}@media(min-width:1000px){header,footer,main{padding-left:54px;padding-right:54px}}@media(max-width:480px){body{font-size:16px}header{font-size:14px;gap:10px}.brand{gap:7px}.lens{width:24px;height:24px}}</style>
+</head>
+<body>
+<header><a class="brand" href="index.html"><span class="lens" aria-hidden="true"></span>OpenIPC Backup</a><a href="index.html">Home</a></header>
+<main><article><h1>Privacy policy</h1>
+<p>OpenIPC Backup is a personal tool operated by <a href="https://github.com/Barmatuhin">Barmatuhin</a> for the owner’s door camera. This policy covers the backup service and its public information pages.</p>
+<p><small>Last updated 25 December 2026</small></p></article>
+<section><h2>Google account access</h2>
+<p>The owner authorizes the server through Google OAuth. The <code>https://www.googleapis.com/auth/drive</code> permission allows it to view, create, change and delete files throughout the authorized Drive. This broad permission lets the service use existing folders and verify recordings created under an earlier OAuth client.</p>
+<p>During setup and operation, the service reads folder and file metadata, including names, identifiers, sizes and checksums, and checks available storage. Directory listings may include unrelated file or folder names. The service uses this information to locate the archive, prevent duplicate uploads and verify copies.</p></section>
+<section><h2>What is stored</h2>
+<p>The owner’s server sends completed video recordings and a project README to Google Drive. Recordings may contain images of people near the camera. The server stores OAuth credentials in a restricted configuration file. A local database records filenames, file attributes and checksums. The initial exclusion list and operational logs can also contain filenames.</p>
+<p>The operator restricts access to these files using operating system permissions. Administrators with full server access can read them. Video transfer logs use error categories and omit raw Google API responses.</p></section>
+<section><h2>Use and sharing</h2>
+<p>The operator uses Google user data only to run and troubleshoot these backups. Google processes the uploaded files through Google Drive. The operator does not sell Google user data, use it for advertising or AI training, or make recordings available through this website.</p>
+<p>OpenIPC Backup’s use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p></section>
+<section><h2>Retention and deletion</h2>
+<p>By default, the service removes a local recording after five days only if it can verify a matching cloud copy. The owner manages cloud retention separately. Drive copies remain until the owner or a separate cleanup process removes them. Local logs rotate, database entries are cleared as files disappear, and the initial exclusion list remains until the owner removes it.</p>
+<p>To disconnect the service, the owner can stop the backup and documentation jobs, revoke access in <a href="https://myaccount.google.com/connections">Google Account connections</a> and remove the local credentials. Revoking access leaves existing files in place. The owner can delete copies from Drive, empty the trash and remove local records and backups separately.</p></section>
+<section><h2>Website visitors</h2>
+<p>These pages include no analytics, sign-in forms or tracking scripts. GitHub Pages hosts the site and logs visitor IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p></section>
+<section><h2>Privacy questions</h2>
+<p>For questions or requests concerning access or deletion, contact the operator through the support email on the Google consent screen or the contact details available on <a href="https://github.com/Barmatuhin">Barmatuhin’s GitHub profile</a>. Do not post recordings, credentials or other personal information in public issues.</p></section></main>
+<footer><a href="https://github.com/Barmatuhin">Maintainer on GitHub</a><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
